@@ -5,7 +5,9 @@
  */
 
 public class Ejercicio0X_NomProb {
-    
+    public static void main(String[] args) {
+        
+    }
 }
 
 /***
