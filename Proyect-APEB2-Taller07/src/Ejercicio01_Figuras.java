@@ -35,21 +35,57 @@ public class Ejercicio01_Figuras {
         int lim;
         System.out.print("Ingrese limite: ");
         lim = tcl.nextInt();
-        System.out.print("\nFig. 1:\n");
+        System.out.print("Fig. 1:\n\n");
         for (int i = 1; i <= lim; i++) { //Iteraciones de filas
             for (int j = 1; j <= i; j++) { //Iteraciones de columnas
                 System.out.print("*");
             }
             System.out.println("");
         }
-        System.out.print("\nFig. 2:\n");
+        System.out.print("Fig. 2:\n\n");
         for (int i = 1; i <= lim; i++) { //Iteraciones de filas
-            for (int j = 1; j <= i; j++) { //Iteraciones de espacios
-                
+            for (int j = 1; j <= lim - i + 2; j++) { //Iteraciones de espacios
+                System.out.print(" ");
             }
-            for (int j = 0; j < 10; j++) { //Iteraciones de asteriscos
-                
+            System.out.print("*");
+            for (int j = 1; j < i; j++) { //Iteraciones de asteriscos
+                System.out.print("**");
             }
+            System.out.println("");
+        }
+        
+        for (int i = 1; i <= lim; i++) { //filas
+            for (int j = 1; j <= lim - i; j++) { //espacios
+                System.out.print(" ");
+            }
+            System.out.print("*");
+            for (int j = 1; j < i; j++) { //astr
+                System.out.print("**");
+            }
+            System.out.println("");
+        }
+        
+        
+        System.out.print("Fig. 3:\n\n");
+        for (int i = 1; i <= lim; i++) { //Iteraciones de filas
+            for (int j = 1; j <= lim - i + 2; j++) { //Iteraciones de espacios
+                System.out.print(" ");
+            }
+            System.out.print("*");
+            for (int j = 1; j < i; j++) { //Iteraciones de asteriscos
+                System.out.print("**");
+            }
+            System.out.println("");
+        }
+        for (int i = 1; i <= lim - 1; i++) { //Iteraciones de filas
+            for (int j = 1; j <= i + 2; j++) { //Iteraciones de espacios
+                System.out.print(" ");
+            }
+            System.out.print("*");
+            for (int j = lim - 1; j > i; j--) { //Iteraciones de asteriscos
+                System.out.print("**");
+            }
+            System.out.println("");
         }
     }
 }
