@@ -53,19 +53,6 @@ public class Ejercicio01_Figuras {
             }
             System.out.println("");
         }
-        
-        for (int i = 1; i <= lim; i++) { //filas
-            for (int j = 1; j <= lim - i; j++) { //espacios
-                System.out.print(" ");
-            }
-            System.out.print("*");
-            for (int j = 1; j < i; j++) { //astr
-                System.out.print("**");
-            }
-            System.out.println("");
-        }
-        
-        
         System.out.print("Fig. 3:\n\n");
         for (int i = 1; i <= lim; i++) { //Iteraciones de filas
             for (int j = 1; j <= lim - i + 2; j++) { //Iteraciones de espacios
@@ -92,5 +79,32 @@ public class Ejercicio01_Figuras {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run:
+Ingrese limite: 5
+Fig. 1:
+
+*
+**
+***
+****
+*****
+Fig. 2:
+
+      *
+     ***
+    *****
+   *******
+  *********
+Fig. 3:
+
+      *
+     ***
+    *****
+   *******
+  *********
+   *******
+    *****
+     ***
+      *
+BUILD SUCCESSFUL (total time: 4 seconds)
  */
