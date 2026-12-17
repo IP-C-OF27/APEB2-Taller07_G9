@@ -1,5 +1,5 @@
 /**
- * Ejercicio 01: "Dado el arreglo; determinar cuantos elementos están arriba de 
+ * Ejercicio 04: "Dado el arreglo; determinar cuantos elementos están arriba de 
  * la media aritmética y cuantos están por debajo de la media aritmética.."
  * int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
  * @author Kenny Gualan, Tamara Fernandez.
@@ -24,9 +24,6 @@ public class Ejercicio04_MediaAritmetica {
         System.out.println("Por abajo de "+ media+ " hay: "+conteoInf);
     }
         }
-            
-      
-
 /***
  * EVIDENCIA DEL RUN:
 Por arriba de 9.0 hay: 8
