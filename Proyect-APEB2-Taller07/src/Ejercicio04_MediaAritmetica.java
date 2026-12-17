@@ -29,5 +29,7 @@ public class Ejercicio04_MediaAritmetica {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+Por arriba de 9.0 hay: 8
+Por abajo de 9.0 hay: 5
+BUILD SUCCESSFUL (total time: 1 second)
  */
