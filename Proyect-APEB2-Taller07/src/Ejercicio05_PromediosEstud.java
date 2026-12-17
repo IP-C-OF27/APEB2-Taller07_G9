@@ -43,7 +43,7 @@ public class Ejercicio05_PromediosEstud {
                     promediosCualitativos[i] = "Promedio Sobresaliente";
         }
         for (int i = 0; i < estudiantes.length; i++) {
-            System.out.printf("%s promedio: %.2f %s\n", estudiantes[i], promedios[i], promediosCualitativos[i]);
+            System.out.printf("%-20s promedio: %-6.2f %s\n", estudiantes[i], promedios[i], promediosCualitativos[i]);
         }
     }
 }
@@ -51,12 +51,12 @@ public class Ejercicio05_PromediosEstud {
 /***
  * EVIDENCIA DEL RUN:
  * run:
-Kimberly Gonzalez promedio: 10,00 Promedio Sobresaliente
-Mark Hogan promedio: 10,00 Promedio Sobresaliente
-Teresa Martinez promedio: 9,10 Promedio Sobresaliente
-Julia Johnson promedio: 7,00 Promedio Bueno
-Mark Cook promedio: 6,10 Promedio Bueno
-Jennifer Manning promedio: 4,00 Promedio Regular
-Juan Vasquez promedio: 8,00 Promedio Bueno
+Kimberly Gonzalez    promedio: 10,00  Promedio Sobresaliente
+Mark Hogan           promedio: 10,00  Promedio Sobresaliente
+Teresa Martinez      promedio: 9,10   Promedio Sobresaliente
+Julia Johnson        promedio: 7,00   Promedio Bueno
+Mark Cook            promedio: 6,10   Promedio Bueno
+Jennifer Manning     promedio: 4,00   Promedio Regular
+Juan Vasquez         promedio: 8,00   Promedio Bueno
 BUILD SUCCESSFUL (total time: 0 seconds)
  */
